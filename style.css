@@ -43,7 +43,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 /* Arabic reads right to left, joins its letters and needs taller lines. */
 [dir=rtl] { --dir: -1; --start: right; }
 [dir=rtl] body { line-height: 1.8; }
-[dir=rtl] h1 { direction: ltr; text-align: right; }
+[dir=rtl] h1 { letter-spacing: 0; line-height: 1.35; }
+[dir=rtl] header p { margin-top: 28px; }
 [dir=rtl] :is(h2, h3) { letter-spacing: 0; line-height: 1.45; }
 bdi, .nb { white-space: nowrap; }
 [dir=rtl] small { direction: ltr; text-align: right; }
