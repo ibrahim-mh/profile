@@ -45,7 +45,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 [dir=rtl] body { line-height: 1.8; }
 [dir=rtl] h1 { direction: ltr; text-align: right; }
 [dir=rtl] :is(h2, h3) { letter-spacing: 0; line-height: 1.45; }
-bdi { white-space: nowrap; }
+bdi, .nb { white-space: nowrap; }
 [dir=rtl] small { direction: ltr; text-align: right; }
 
 @media (max-width: 640px) {
